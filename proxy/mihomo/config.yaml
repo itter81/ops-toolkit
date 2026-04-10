@@ -1,0 +1,8 @@
+# 机场订阅配置文件
+# 来源：Clash Verge 导出的订阅 yaml
+# 重命名为 config.yaml 放到此目录
+# 
+# 必须包含以下字段：
+# mixed-port: 7890
+# proxies: [...]
+# rules: [...]
